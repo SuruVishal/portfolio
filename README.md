@@ -2,7 +2,7 @@
 
 Electronics and Communication Engineering student focused on embedded systems, firmware development, hardware validation, and VLSI.
 
-🌐 **Portfolio:** [View my portfolio](https://github.com/SuruVishal/portfolio)  
+🌐 **Portfolio:** [View my portfolio](https://suruvishal.github.io/portfolio/)  
 💻 **GitHub:** [SuruVishal](https://github.com/SuruVishal)  
 🔗 **LinkedIn:** [vishal-suru](https://www.linkedin.com/in/vishal-suru-6a5a95375)  
 📍 **Location:** Narasapur, Andhra Pradesh
